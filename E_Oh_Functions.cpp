@@ -42,23 +42,3 @@ int main()
 {
     FASTIO;solve();
 }
-void solve(){
-    ll n;
-    cin>>n;
-    vector<ll>a(n);
-    for(int i=0;i<n;i++){
-        cin>>a[i];
-    }
-    for(int i=0;i<n;i++){
-        if(a[i]>1){
-            cout<<499122177<<endl;
-            return;
-        }
-    }
-    if(n%2!=0){
-        cout<<1<<endl;
-    }else{
-        cout<<0<<endl;
-    }
-    
-}

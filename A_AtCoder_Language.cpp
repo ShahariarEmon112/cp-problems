@@ -105,33 +105,3 @@ int main()
         solve();
     }
 }
-void solve() {
-    int n, m;
-    cin >> n >> m;
-    string s, t;
-    cin >> s >> t;
-    vector<int> diff(n + 2, 0); // 1-based to n-based
-    
-    while (m--) {
-        int l, r;
-        cin >> l >> r;
-        diff[l]++;
-        if (r + 1 <= n) {
-            diff[r + 1]--;
-        }
-    }
-    rep(i,0,diff.size()) cout<<diff[i]<<endl;
-    // Compute prefix sum to get the count of operations per position
-    for (int i = 1; i <= n; ++i) {
-        diff[i] += diff[i - 1];
-    }
-    
-    // Check each position: if diff[i] is odd, swap s[i-1] and t[i-1] (0-based)
-    for (int i = 1; i <= n; ++i) {
-        if (diff[i] % 2 != 0) {
-            swap(s[i - 1], t[i - 1]);
-        }
-    }
-    
-    cout << s << endl;
-}

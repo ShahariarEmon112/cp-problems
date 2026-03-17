@@ -32,7 +32,3 @@ int main()
         solve();
     }
 }
-rev(i,n-1,0){
-        if(s[i]=='(') cnt++;
-        if(s[i-1]==')' && cnt>=2) flag=true;
-    }
