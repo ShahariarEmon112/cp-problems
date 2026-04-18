@@ -94,7 +94,6 @@ void solve(){
     rep(i,0,n) cin>>a[i];
     vector<vector<ll>>pmx(n,vector<ll>(n)),smx(n,vector<ll>(n));
     vector<vector<ll>>rs(n,vector<ll>(n)),ls(n,vector<ll>(n));
-    // Build pmx[i][k],rs[i][k] for all i <= k
     rep(i,0,n){
         pmx[i][i]=a[i];
         rs[i][i]=max(0LL,h-a[i]);
